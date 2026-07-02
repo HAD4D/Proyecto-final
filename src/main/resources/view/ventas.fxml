@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="590.0" prefWidth="760.0" styleClass="pane-principal" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="pe.edu.upeu.controller.VentaController">
+    <children>
+        <Label layoutX="25.0" layoutY="20.0" styleClass="titulo-pantalla" text="Pasarela de Facturación y Ventas">
+            <font><Font size="22.0" /></font>
+        </Label>
+
+        <VBox layoutX="25.0" layoutY="75.0" prefWidth="260.0" spacing="8.0">
+            <children>
+                <VBox spacing="4.0">
+                    <children>
+                        <Label text="Buscar Comprador (Cliente)" />
+                        <TextField fx:id="txtBuscadorCliente" promptText="Escribe nombre o documento..." />
+                        <ListView fx:id="lvClientesBusqueda" prefHeight="80.0" prefWidth="260.0" />
+                        <Label fx:id="lblDetalleCliente" style="-fx-text-fill: #abc0c4; -fx-font-size: 11px; -fx-font-style: italic;" text="Ningún cliente seleccionado" wrapText="true" />
+                    </children>
+                </VBox>
+
+                <Separator />
+
+                <VBox spacing="4.0">
+                    <children>
+                        <Label text="Buscar Equipo / Componente" />
+                        <TextField fx:id="txtBuscadorProducto" promptText="Escribe para buscar hardware..." />
+                        <ListView fx:id="lvProductosBusqueda" prefHeight="80.0" prefWidth="260.0" />
+                        <Label fx:id="lblDetalleProducto" style="-fx-text-fill: #abc0c4; -fx-font-size: 11px; -fx-font-style: italic;" text="Ningún producto seleccionado" wrapText="true" />
+                    </children>
+                </VBox>
+
+                <VBox spacing="4.0">
+                    <children>
+                        <Label text="Cantidad de Unidades" />
+                        <TextField fx:id="txtCantidad" promptText="Unidades deseadas" />
+                    </children>
+                </VBox>
+
+                <VBox spacing="6.0" style="-fx-padding: 5 0 0 0;">
+                    <children>
+                        <Button maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#agregarAlCarrito" styleClass="button-secondary" text="AGREGAR AL CARRITO" style="-fx-background-color: #007aff; -fx-text-fill: white;" />
+                        <Button maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#procesarVenta" styleClass="button-primary" text="PROCESAR TRANSACCIÓN" />
+                        <Button maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#limpiarCarrito" styleClass="button-secondary" text="Vaciar Carrito" />
+                    </children>
+                </VBox>
+            </children>
+        </VBox>
+
+        <VBox layoutX="310.0" layoutY="75.0" prefHeight="470.0" prefWidth="420.0" spacing="10.0" styleClass="card-login" style="-fx-padding: 15;">
+            <children>
+                <Label style="-fx-font-weight: bold; -fx-text-fill: #00b37e;" text="CARRITO DE COMPRAS ACTUAL" />
+
+                <TableView fx:id="tablaCarrito" prefHeight="310.0" prefWidth="390.0">
+                    <columns>
+                        <TableColumn fx:id="colProducto" prefWidth="160.0" text="Producto" />
+                        <TableColumn fx:id="colCantidad" prefWidth="60.0" text="Cant." />
+                        <TableColumn fx:id="colPrecioUnit" prefWidth="80.0" text="P. Unit" />
+                        <TableColumn fx:id="colSubtotal" prefWidth="85.0" text="Subtotal" />
+                    </columns>
+                </TableView>
+
+                <VBox alignment="CENTER_RIGHT" spacing="4.0" style="-fx-padding: 5 0 0 0;">
+                    <children>
+                        <Label fx:id="lblSubtotalCarrito" style="-fx-font-size: 13px; -fx-text-fill: #abc0c4;" text="Op. Gravada: S/. 0.00" />
+                        <Label fx:id="lblIgvCarrito" style="-fx-font-size: 13px; -fx-text-fill: #abc0c4;" text="I.G.V. (18%): S/. 0.00" />
+                        <Label fx:id="lblTotalCarrito" style="-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #ffffff;" text="TOTAL: S/. 0.00" />
+                    </children>
+                </VBox>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

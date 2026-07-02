@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="480.0" prefWidth="780.0" styleClass="pane-principal" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="pe.edu.upeu.controller.ProductoController">
+    <children>
+        <Label layoutX="25.0" layoutY="20.0" styleClass="titulo-pantalla" text="Mantenimiento de Almacén">
+            <font><Font size="22.0" /></font>
+        </Label>
+        <VBox layoutX="25.0" layoutY="75.0" prefWidth="240.0" spacing="15.0">
+            <children>
+                <VBox spacing="5.0">
+                    <children>
+                        <Label text="Nombre del Producto" />
+                        <TextField fx:id="txtNombre" promptText="Ej. Teclado Mecánico RGB" />
+                    </children>
+                </VBox>
+                <VBox spacing="5.0">
+                    <children>
+                        <Label text="Precio (S/.)" />
+                        <TextField fx:id="txtPrecio" promptText="0.00" />
+                    </children>
+                </VBox>
+                <VBox spacing="5.0">
+                    <children>
+                        <Label text="Stock Inicial" />
+                        <TextField fx:id="txtStock" promptText="0" />
+                    </children>
+                </VBox>
+                <VBox spacing="10.0" style="-fx-padding: 10 0 0 0;">
+                    <children>
+                        <HBox spacing="10.0">
+                            <children>
+                                <Button fx:id="btnRegistrar" mnemonicParsing="false" onAction="#registrar" prefWidth="115.0" styleClass="button-primary" text="Guardar" />
+                                <Button mnemonicParsing="false" onAction="#limpiar" prefWidth="115.0" styleClass="button-secondary" text="Limpiar" />
+                            </children>
+                        </HBox>
+                        <HBox spacing="10.0">
+                            <children>
+                                <Button mnemonicParsing="false" onAction="#prepararEdicion" prefWidth="115.0" style="-fx-background-color: #eab308; -fx-text-fill: #121214; -fx-font-weight: bold; -fx-background-radius: 6px; -fx-padding: 8; -fx-cursor: hand;" text="EDITAR 📝" />
+                                <Button mnemonicParsing="false" onAction="#eliminarSeleccionado" prefWidth="115.0" style="-fx-background-color: #ef4444; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 6px; -fx-padding: 8; -fx-cursor: hand;" text="ELIMINAR 🗑" />
+                            </children>
+                        </HBox>
+                    </children>
+                </VBox>
+            </children>
+        </VBox>
+        <TableView fx:id="tablaProductos" layoutX="290.0" layoutY="75.0" prefHeight="370.0" prefWidth="465.0">
+            <columns>
+                <TableColumn fx:id="colId" prefWidth="50.0" text="ID" />
+                <TableColumn fx:id="colNombre" prefWidth="210.0" text="Descripción del Hardware" />
+                <TableColumn fx:id="colPrecio" prefWidth="100.0" text="Precio Unit." />
+                <TableColumn fx:id="colStock" prefWidth="100.0" text="Unidades" />
+            </columns>
+        </TableView>
+    </children>
+</AnchorPane>

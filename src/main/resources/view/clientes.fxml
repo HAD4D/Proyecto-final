@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="480.0" prefWidth="780.0" styleClass="pane-principal" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="pe.edu.upeu.controller.ClienteController">
+    <children>
+        <Label layoutX="25.0" layoutY="20.0" styleClass="titulo-pantalla" text="Cartera de Clientes">
+            <font><Font size="22.0" /></font>
+        </Label>
+        <VBox layoutX="25.0" layoutY="75.0" prefWidth="240.0" spacing="12.0">
+            <children>
+                <VBox spacing="5.0"><children><Label text="Documento Identidad" /><TextField fx:id="txtDocumento" promptText="DNI o RUC" /></children></VBox>
+                <VBox spacing="5.0"><children><Label text="Nombres Completos" /><TextField fx:id="txtNombres" promptText="Nombre del Comprador" /></children></VBox>
+                <VBox spacing="5.0"><children><Label text="Contacto Telefónico" /><TextField fx:id="txtTelefono" promptText="987654321" /></children></VBox>
+                <VBox spacing="5.0"><children><Label text="Correo Electrónico" /><TextField fx:id="txtCorreo" promptText="usuario@tecnologia.com" /></children></VBox>
+                <VBox spacing="10.0" style="-fx-padding: 10 0 0 0;">
+                    <children>
+                        <HBox spacing="10.0">
+                            <children>
+                                <Button fx:id="btnRegistrar" mnemonicParsing="false" onAction="#registrar" prefWidth="115.0" styleClass="button-primary" text="Registrar" />
+                                <Button mnemonicParsing="false" onAction="#limpiar" prefWidth="115.0" styleClass="button-secondary" text="Limpiar" />
+                            </children>
+                        </HBox>
+                        <HBox spacing="10.0">
+                            <children>
+                                <Button mnemonicParsing="false" onAction="#prepararEdicion" prefWidth="115.0" style="-fx-background-color: #eab308; -fx-text-fill: #121214; -fx-font-weight: bold; -fx-background-radius: 6px; -fx-padding: 8; -fx-cursor: hand;" text="EDITAR 📝" />
+                                <Button mnemonicParsing="false" onAction="#eliminarSeleccionado" prefWidth="115.0" style="-fx-background-color: #ef4444; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 6px; -fx-padding: 8; -fx-cursor: hand;" text="ELIMINAR 🗑" />
+                            </children>
+                        </HBox>
+                    </children>
+                </VBox>
+            </children>
+        </VBox>
+        <TableView fx:id="tablaClientes" layoutX="290.0" layoutY="75.0" prefHeight="370.0" prefWidth="465.0">
+            <columns>
+                <TableColumn fx:id="colId" prefWidth="45.0" text="ID" />
+                <TableColumn fx:id="colDocumento" prefWidth="95.0" text="Nº Documento" />
+                <TableColumn fx:id="colNombres" prefWidth="145.0" text="Cliente" />
+                <TableColumn fx:id="colTelefono" prefWidth="90.0" text="Teléfono" />
+                <TableColumn fx:id="colCorreo" prefWidth="88.0" text="Email" />
+            </columns>
+        </TableView>
+    </children>
+</AnchorPane>

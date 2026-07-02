@@ -1,0 +1,148 @@
+/* ==========================================================
+   TEMA OSCURO - SYSVENTAS TECNO
+   ========================================================== */
+
+.root {
+    -fx-background-color: #121214;
+    -fx-base: #1e1e24; /* Bordes de menu y lineas de tabla */
+    -fx-text-fill: #ffffff;
+}
+
+/* Contenedores Principales */
+.pane-principal {
+    -fx-background-color: #121214; /* Fondo 1 de inicio de sesion y ventanas */
+}
+
+.card-login {
+    -fx-background-color: #1a1a1e; /* Fondo 2 de inicio de sesion y ticket de compra*/
+    -fx-background-radius: 12px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.5), 15, 0, 0, 10);
+}
+
+/* Tipografía y Etiquetas */
+.label {
+    -fx-text-fill: #e1e1e6;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+.titulo-pantalla {
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+}
+
+/* Campos de Entrada (TextFields, Password, Combos) */
+.text-field, .password-field, .combo-box {
+    -fx-background-color: #202024; /*fondo de la barra de contraseña*/
+    -fx-text-fill: #ffffff; /*teto de contraseña*/
+    -fx-border-color: #323238; /*borde de barra contraseña*/
+    -fx-border-width: 1px;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-padding: 8px 12px;
+    -fx-prompt-text-fill: #7c7c8a; /*label contraseña y usuario*/
+}
+
+.text-field:focused, .password-field:focused, .combo-box:focused {
+    -fx-border-color: #00875f; /* borde del barra de ingreso */
+    -fx-background-color: #121214; /* seleccionar opcion de texto en la barra de ingreso etc*/
+}
+
+/* Botón Principal (Firme y Centrado) */
+.button-primary {
+    -fx-background-color: #00875f; /* boton ingresar, guardar, procesar transaccions */
+    -fx-text-fill: #ffffff; /* texto de boton ingresar, guardar, procesar transaccions */
+    -fx-font-weight: bold;
+    -fx-background-radius: 6px;
+    -fx-padding: 10px 20px;
+    -fx-cursor: hand;
+    -fx-alignment: center;
+}
+
+.button-primary:hover {
+    -fx-background-color: #00b37e; /* pasar puntero en boton ingresar, guardar, procesar transaccions */
+}
+
+/* Botón Secundario / Limpiar */
+.button-secondary {
+    -fx-background-color: #29292e; /* Boton de limpiar y salir */
+    -fx-text-fill: #e1e1e6; /* texto de boton de limpiar y salir */
+    -fx-background-radius: 6px;
+    -fx-padding: 10px 20px;
+    -fx-cursor: hand;
+    -fx-alignment: center;
+}
+
+.button-secondary:hover {
+    -fx-background-color: #323238; /* color al pasar puntero boton de limpiar */
+}
+
+/* ==========================================================
+   TABLAS EN MODO OSCURO
+   ========================================================== */
+.table-view {
+    -fx-background-color: #1a1a1e;
+    -fx-border-color: #323238;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #202024; /* Barra superior de la tabla */
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #00b37e; /* Texto superior de la tabla */
+    -fx-font-weight: bold;
+}
+
+/* Fuerza a que el texto interno de cada celda sea blanco */
+.table-view .table-cell {
+    -fx-text-fill: #ffffff;
+}
+
+/* Control de filas */
+.table-view .table-row-cell {
+    -fx-background-color: #1a1a1e; /* Fondo de tablas*/
+    -fx-text-fill: #ffffff;
+}
+/* Pasar puntero en las tablas barras*/
+.table-view .table-row-cell:filled:hover {
+    -fx-background-color: #29292e;
+}
+/* Pasar puntero en las tablas texto*/
+.table-view .table-row-cell:filled:hover .table-cell {
+    -fx-text-fill: #ffffff;
+}
+/* Color de seleccion de las filas tablas */
+.table-view .table-row-cell:selected {
+    -fx-background-color: #0033cc;
+}
+/* Color del texto seleccionado en las tablas */
+.table-view .table-row-cell:selected .table-cell {
+    -fx-text-fill: #ffffff;
+}
+/*============================================================================================*/
+/* Barra de Menú Superior */
+.menu-bar {
+    -fx-background-color: #1a1a1e;
+}
+/* Texto de menu superrior*/
+.menu-bar .label {
+    -fx-text-fill: #ffffff;
+}
+/* Sub Barra de menu superior*/
+.menu-item {
+    -fx-background-color: #1a1a1e;
+}
+/* Texto de sub barra de menu superior*/
+.menu-item .label {
+    -fx-text-fill: #ffffff;
+}
+/* Seleccion de sub barra de menu superior*/
+.menu-item:focused {
+    -fx-background-color: #00875f;
+}

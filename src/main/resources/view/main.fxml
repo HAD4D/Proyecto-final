@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<VBox prefHeight="550.0" prefWidth="800.0" styleClass="pane-principal" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="pe.edu.upeu.controller.MainController">
+    <children>
+        <MenuBar>
+            <menus>
+                <Menu mnemonicParsing="false" text="Sistema">
+                    <items>
+                        <MenuItem mnemonicParsing="false" onAction="#cambiarTema" text="Alternar Modo Claro / Oscuro 🌓" />
+                    </items>
+                </Menu>
+                <Menu mnemonicParsing="false" text="Mantenimientos">
+                    <items>
+                        <MenuItem mnemonicParsing="false" onAction="#menuProductos" text="Productos Tecnológicos" />
+                        <MenuItem mnemonicParsing="false" onAction="#menuClientes" text="Directorio de Clientes" />
+                    </items>
+                </Menu>
+                <Menu mnemonicParsing="false" text="Operaciones">
+                    <items>
+                        <MenuItem mnemonicParsing="false" onAction="#menuVentas" text="Registrar Nueva Venta 🛒" />
+                    </items>
+                </Menu>
+            </menus>
+        </MenuBar>
+        <AnchorPane VBox.vgrow="ALWAYS">
+            <children>
+                <StackPane layoutY="100.0" AnchorPane.leftAnchor="50.0" AnchorPane.rightAnchor="50.0">
+                    <children>
+
+                        <ImageView fx:id="imgBanner" fitWidth="750" opacity="0.25" pickOnBounds="true" preserveRatio="true">
+                            <image>
+                                <Image url="@../img/Banner.jpg" />
+                            </image>
+                        </ImageView>
+
+                        <VBox alignment="CENTER" spacing="10.0">
+                            <children>
+                                <Label styleClass="titulo-pantalla" text="BIENVENIDO A SYSVENTAS TECNO">
+                                    <font>
+                                        <Font size="28.0" />
+                                    </font>
+                                </Label>
+                                <Label style="-fx-text-fill: #00b37e;" text="Sistema integrado de ventas y control de activos de hardware">
+                                    <font>
+                                        <Font size="14.0" />
+                                    </font>
+                                </Label>
+                            </children>
+                        </VBox>
+
+                    </children>
+                </StackPane>
+            </children>
+        </AnchorPane>
+    </children>
+</VBox>
